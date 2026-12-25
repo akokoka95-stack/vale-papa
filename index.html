@@ -647,7 +647,8 @@
   "use strict";
 
   var TARGET = new Date("2026-12-25T00:00:00-06:00").getTime();
-  var KEY = "vale-papa-navidad-2026";
+  var KEY = "vale-papa-navidad-2026-v2";
+  try { localStorage.removeItem("vale-papa-navidad-2026"); } catch (e) {}
 
   /* ---------- cover ---------- */
   var cover = document.getElementById("cover");
